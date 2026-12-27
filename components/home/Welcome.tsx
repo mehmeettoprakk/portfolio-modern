@@ -31,7 +31,7 @@ export const Welcome = () => {
               "Next Developer.",
               "React Developer.",
               "Javascript Developer.",
-              "Programer.",
+              "Programmer.",
             ]}
           />
         </span>

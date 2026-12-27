@@ -36,7 +36,7 @@ export const Info = () => {
       background: "#111",
       confirmButtonColor: "#000",
       showCloseButton: true,
-      confirmButtonText: ` <a href=${contact.href} target="blank">  Open it in new tab!🔥 /a>`,
+      confirmButtonText: ` <a href=${contact.href} target="blank">  Open it in new tab!🔥</a>`,
       icon: "info",
     });
   };
@@ -63,7 +63,7 @@ export const Info = () => {
             {" "}
             Computer Engineering
           </span>{" "}
-          student, close to gradution, with a strong focus on{" "}
+          graduate with a strong focus on{" "}
           <span className="text-blue-400 font-bold">React </span> and{" "}
           <span className="text-green-400 font-bold">Next.js</span>. I&apos;m
           passionate about creating{" "}

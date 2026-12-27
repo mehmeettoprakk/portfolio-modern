@@ -2,7 +2,7 @@
 
 import Swal from "sweetalert2";
 import Image from "next/image";
-import { SiReact, SiPython, SiOpenai, SiSharp, SiUnity } from "react-icons/si";
+import { SiReact, SiPython, SiSharp, SiUnity } from "react-icons/si";
 import {
   BiLogoCss3,
   BiLogoJavascript,
@@ -25,10 +25,6 @@ export const ProjectLists = () => {
         {
           name: "Python",
           logo: <SiPython className="text-white w-7 h-7" />,
-        },
-        {
-          name: "OpenAI",
-          logo: <SiOpenai className="text-white w-7 h-7" />,
         },
       ],
     },
@@ -89,7 +85,7 @@ export const ProjectLists = () => {
     {
       name: "Youtube Sentiment Analysis",
       description:
-        "YouTube Sentiment Analysis is a Python-based NLP project that uses Word2Vec and LSTM models to classify YouTube comments as positive, negative, or neutral. It features a Tkinter-based GUI for user interaction and includes preprocessed datasets, model comparisons, and sentiment predictions.",
+        "YouTube Sentiment Analysis is a Python-based NLP project that uses Word2Vec embeddings and a feedforward neural network to classify YouTube comments as positive, negative, or neutral. It features a Tkinter-based GUI for user interaction and includes preprocessed datasets, model comparisons, and sentiment predictions.",
       title: "Visit Youtube Sentiment Analysis? ☄️",
       link: "https://github.com/mehmeettoprakk/youtube_sentiment_analysis",
       img: "/project/youtube.jpg",
@@ -97,10 +93,6 @@ export const ProjectLists = () => {
         {
           name: "Python",
           logo: <SiPython className="text-white w-7 h-7" />,
-        },
-        {
-          name: "OpenAI",
-          logo: <SiOpenai className="text-white w-7 h-7" />,
         },
       ],
     },
